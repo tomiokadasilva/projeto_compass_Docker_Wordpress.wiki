@@ -1,4 +1,4 @@
-### **Virtual Private Network (VPC)**
+### **Virtual Private Cloud (VPC)**
 
 Uma VPC é um ambiente de redes dentro da AWS que nos permite criar uma seções isoladas da Cloud AWS. Nesse ambiente, podemos provisionar alguns recursos, como instâncias EC2, Banco de Dados RDS, Load balancers Elásticos na rede virtual que nós definirmos.
 
