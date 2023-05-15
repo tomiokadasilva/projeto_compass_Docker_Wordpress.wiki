@@ -4,4 +4,6 @@ Nesta Wiki iremos cobrir os tópicos abordados neste projeto de uma forma um pou
 
 ### Índice
 
+[Amazon Machine Images (AMI)](https://github.com/tomiokadasilva/projeto_compass_Docker_Wordpress/wiki/Amazon-Machine-Images-(AMI)#amazon-machine-images-ami)
+
 
